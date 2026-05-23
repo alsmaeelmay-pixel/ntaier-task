@@ -1,0 +1,12 @@
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\bin\Debug\net9.0\DataAccess.deps.json
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\bin\Debug\net9.0\DataAccess.dll
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\bin\Debug\net9.0\DataAccess.pdb
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfoInputs.cache
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.AssemblyInfo.cs
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.csproj.CoreCompileInputs.cache
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.sourcelink.json
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.dll
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\refint\DataAccess.dll
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\DataAccess.pdb
+F:\may\may\SV (1)\ToDoSolution_SV\DataAccess\obj\Debug\net9.0\ref\DataAccess.dll

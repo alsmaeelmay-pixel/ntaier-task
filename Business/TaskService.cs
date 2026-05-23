@@ -36,10 +36,17 @@ namespace NTierTodoApp.Business
                 task.IsComplete = true;
         }
 
-        // TODO: تنفيذ دالة حذف المهمة
         public void DeleteTask(int id)
         {
-            // TODO: استدعاء دالة الحذف في طبقة DataAccess
+            repository.Delete(id);
+        }
+
+        public void UpdateTask(int id, string title)
+        {
+            if (string.IsNullOrWhiteSpace(title))
+                return;
+
+            repository.UpdateTitle(id, title);
         }
     }
 }

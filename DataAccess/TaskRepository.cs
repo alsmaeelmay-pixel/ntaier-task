@@ -27,12 +27,18 @@ namespace NTierTodoApp.DataAccess
             return tasks.FirstOrDefault(t => t.Id == id);
         }
 
-        // TODO: تنفيذ دالة حذف المهمة
         public void Delete(int id)
         {
-            // TODO: ابحث عن المهمة باستخدام id
+            var task = tasks.FirstOrDefault(t => t.Id == id);
+            if (task != null)
+                tasks.Remove(task);
+        }
 
-            // TODO: إذا كانت المهمة موجودة، قم بإزالتها من القائمة
+        public void UpdateTitle(int id, string title)
+        {
+            var task = tasks.FirstOrDefault(t => t.Id == id);
+            if (task != null)
+                task.Title = title;
         }
     }
 }

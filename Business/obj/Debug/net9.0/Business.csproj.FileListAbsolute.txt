@@ -1,0 +1,16 @@
+F:\may\may\SV (1)\ToDoSolution_SV\Business\bin\Debug\net9.0\Business.deps.json
+F:\may\may\SV (1)\ToDoSolution_SV\Business\bin\Debug\net9.0\Business.dll
+F:\may\may\SV (1)\ToDoSolution_SV\Business\bin\Debug\net9.0\Business.pdb
+F:\may\may\SV (1)\ToDoSolution_SV\Business\bin\Debug\net9.0\DataAccess.dll
+F:\may\may\SV (1)\ToDoSolution_SV\Business\bin\Debug\net9.0\DataAccess.pdb
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.csproj.AssemblyReference.cache
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.AssemblyInfoInputs.cache
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.AssemblyInfo.cs
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.csproj.CoreCompileInputs.cache
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.sourcelink.json
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.csproj.Up2Date
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.dll
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\refint\Business.dll
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\Business.pdb
+F:\may\may\SV (1)\ToDoSolution_SV\Business\obj\Debug\net9.0\ref\Business.dll

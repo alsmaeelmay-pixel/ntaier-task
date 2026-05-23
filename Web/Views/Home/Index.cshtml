@@ -25,7 +25,21 @@
                     </form>
                 }
 
-                <!-- TODO: إضافة زر حذف المهمة -->
+                <!-- حذف -->
+                <form method="post" asp-action="DeleteTask" style="display:inline; margin-left:8px;">
+                    <input type="hidden" name="id" value="@task.Id" />
+                    <button type="submit">حذف</button>
+                </form>
+
+                @if(!task.IsComplete)
+                {
+                    <!-- تعديل العنوان -->
+                    <form method="post" asp-action="UpdateTask" style="display:inline; margin-left:8px;">
+                        <input type="hidden" name="id" value="@task.Id" />
+                        <input type="text" name="title" value="@task.Title" />
+                        <button type="submit">تعديل</button>
+                    </form>
+                }
             </li>
         }
     </ul>
